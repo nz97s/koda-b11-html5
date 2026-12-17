@@ -1,12 +1,17 @@
+span {
+  color: #fe7902;
+}
+
 body {
   margin: 0;
   padding: 0;
   font-family: 'Plus Jakarta Sans',sans-serif;
   color: #ffffff;
-  background-color: black;
+  background-color:#111111;
 }
 
 header {
+  background-color: transparent;
   position: relative;
   height: 80px;
 }
@@ -52,6 +57,11 @@ header > button {
 div.main {
   position: relative;
   height: 500px;
+  background:
+        radial-gradient(
+            ellipse at 75% 50%,
+            #fe79024d,transparent 60%),
+            #111111;
 }
 
 div.main-content {
@@ -77,6 +87,10 @@ div.main-content > h2 {
   font-size: 40px;
 }
 
+div.main-content > p.new-p {
+  margin: 40px 0px;
+}
+
 div.main-content > a {
   margin-right: 15px;
   padding: 10px 20px;
@@ -89,4 +103,200 @@ div.main-content > a:hover {
   color: black;
   background-color: #fe7902;
   border: 1px solid #fe7902;
+}
+
+div.main > img {
+  width: 500px;
+  height: 500px;
+  position: absolute;
+  right: 20%;
+  top: 10%;
+}
+
+div.service{
+  position: relative;
+  height: 500px;
+}
+
+div.head-service {
+  position: absolute;
+  top: 30px;
+  left: 6%;
+}
+
+div.service-1 {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border: 2px solid #ffffff;
+  border-radius: 30px;
+  top: 32%;
+  left: 16%;
+  text-align: center;
+}
+
+div.service-1 > img {
+  width: 80px;
+  height: 80px;
+  margin-top: 30px;
+}
+
+div.service-1 > h4 {
+  font-size: 22px;
+}
+
+div.service-1 > p {
+  padding: 0px 20px;
+  font-size: 15px;
+}
+div.service-2 {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border: 2px solid #ffffff;
+  border-radius: 30px;
+  top: 32%;
+  left: 40%;
+  text-align: center;
+}
+
+div.service-2 > img {
+  width: 80px;
+  height: 80px;
+  margin-top: 30px;
+}
+
+div.service-2 > h4 {
+  font-size: 22px;
+}
+
+div.service-2 > p {
+  padding: 0px 20px;
+  font-size: 15px;
+}
+div.service-3 {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border: 2px solid #ffffff;
+  border-radius: 30px;
+  top: 32%;
+  left: 63%;
+  text-align: center;
+}
+
+div.service-3 > img {
+  width: 80px;
+  height: 80px;
+  margin-top: 30px;
+}
+
+div.service-3 > h4 {
+  font-size: 22px;
+}
+
+div.service-3 > p {
+  padding: 0px 20px;
+  font-size: 15px;
+}
+
+div.review {
+  position: relative;
+  height: 400px;
+}
+
+div.head-review {
+  position: absolute;
+  left: 5%;
+}
+
+div.user-review {
+  position: absolute;
+  width: 1200px;
+  border: 1px solid #616060;
+  border-radius: 50px;
+  text-align: center;
+}
+
+div.contact {
+  position: relative;
+  height: 500px;
+}
+
+div.banner-contact {
+  position: absolute;
+  left: 8%;
+  width: 1200px;
+  height: 400px;
+  background-color: #fe7902;
+  border-radius: 50px;
+}
+
+div.banner-contact > h1 {
+  margin-top: 100px;
+  margin-left: 70px;
+  font-size: 48px;
+}
+
+div.banner-contact > h2 {
+  margin-left: 70px;
+  font-size: 38px;
+}
+
+div.contact > img {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  right: 9%;
+}
+
+div.contact > button {
+  position: absolute;
+  width: 120px;
+  height: 40px;
+  top: 50%;
+  left: 13%;
+  border: none;
+  border-radius: 20px;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+div.banner-contact > h1 > span {
+  color: #000000;
+}
+
+div.banner-contact > h2 > span {
+  color: #000000;
+}
+
+footer {
+  position: relative;
+  margin-bottom: 20px;
+  height: 60px;
+  background-color: #fe7902;
+}
+
+div.head-footer {
+  position: absolute;
+  top: 22px;
+  left: 5%;
+}
+
+nav.footer-nav > a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-right: 50px;
+  text-align: center;
+}
+
+div.ico-medsos {
+  position: absolute;
+  right: 5%;
+  top: 10px;
+}
+
+div.ico-medsos > img {
+  width: 40px;
+  height: 40px;
 }
