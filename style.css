@@ -48,3 +48,45 @@ header > button {
   text-decoration: none ;
   color: #ffffff;
 }
+
+div.main {
+  position: relative;
+  height: 500px;
+}
+
+div.main-content {
+  position: absolute;
+  left: 8%;
+  top: 150px;
+}
+
+div.main-content > p.new {
+  width: 200px;
+  height: 20px;
+  font-size: 12px;
+  border: 2px solid #616060;
+  border-radius: 15px;
+  padding: 5px 0px 0px 17px;
+}
+
+div.main-content > h1 {
+  font-size: 28px;
+}
+
+div.main-content > h2 {
+  font-size: 40px;
+}
+
+div.main-content > a {
+  margin-right: 15px;
+  padding: 10px 20px;
+  border: 1px solid white;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+div.main-content > a:hover {
+  color: black;
+  background-color: #fe7902;
+  border: 1px solid #fe7902;
+}
